@@ -1,4 +1,4 @@
-# Shopify Admin Hackathon Challenge
+# Shopify Admin Hackathon Challenge    
 
 I'm thrilled to share my successful completion of the Level Up Front Hackathon Challenge, an exhilarating journey into bringing the Figma design to life for Shopify's onboarding dashboard. Here are the key details:
 
