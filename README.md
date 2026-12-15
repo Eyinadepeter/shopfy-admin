@@ -4,7 +4,7 @@ I'm thrilled to share my successful completion of the Level Up Front Hackathon C
 
 ## Challenge Highlights:
 
-- **Challenge Name:** Level Up Front Hackathon Challenge         
+- **Challenge Name:** Level Up Front Hackathon Challenge            
 - **Technology Used:** HTML, CSS, Vanilla Javascript
 - **Description:** I undertook the challenge of recreating a production-ready dashboard based on the provided Figma design, tailored for Shopify's extensive merchant base of 1.75 million users. The focus was on ensuring a seamless experience for mouse users, keyboard-only users, and screen reader users. Additionally, I crafted a fully responsive design for both mobile phones and desktops, exclusively optimized for the Google Chrome browser.
 
